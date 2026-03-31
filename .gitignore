@@ -1,12 +1,17 @@
-.DS_Store
-.idea
-.ipynb_checkpoints/
-.vscode
-__pycache__/
+# --- Model Checkpoints (The heavy 1.1GB stuff) ---
+out-*/
+out_*/
+*.pt
+*.pth
+
+# --- Data and Binaries ---
+data/
 *.bin
 *.pkl
-*.pt
+
+# --- Python and System clutter ---
+__pycache__/
 *.pyc
-input.txt
-env/
-venv/
+logs/
+.vscode/
+
